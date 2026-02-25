@@ -1,0 +1,10 @@
+package multithreads;
+
+public class CountLive {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
